@@ -1,0 +1,10 @@
+node_modules/
+
+# production build
+dist/
+build/
+.next/
+out/
+
+# local env files
+.env
